@@ -1,0 +1,27 @@
+# README – Ubuntu Image Fetcher
+
+## Project Overview
+The Ubuntu Image Fetcher is a Python script that allows users to download one or more images directly from the web.  
+It ensures safe and mindful downloading by:
+- Checking if the URL actually points to an image.
+- Rejecting files larger than 5 MB.
+- Avoiding duplicate saves using a hash-based filename system.
+- Organizing all images neatly inside a `Fetched_Images/` folder.
+
+---
+
+## Features
+- Download one or more images (comma-separated URLs).
+- Automatically creates a storage folder (`Fetched_Images`).
+- Verifies file type (only saves images).
+- Prevents duplicates by adding a unique hash to filenames.
+- Handles errors gracefully (e.g., no internet, wrong URLs).
+
+---
+
+## Requirements
+Make sure you have **Python 3.7+** installed.  
+You’ll also need the following Python library:
+
+```bash
+pip install requests
